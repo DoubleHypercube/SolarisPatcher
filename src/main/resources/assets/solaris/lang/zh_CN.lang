@@ -1,18 +1,33 @@
-item.Wand.mithril.cap=秘银镶边
+item.Wand.mithril.cap=秘银装饰
 item.Wand.morgul.cap=魔古尔钢诅咒
 
-item.Wand.mallorn.rod=玛罗恩
-item.Wand.mirkoak.rod=幽暗橡木
-item.Wand.charred.rod=焦黑木
+item.Wand.mallorn.rod=瑁珑木
+item.Wand.mirkoak.rod=黑橡木
+item.Wand.charred.rod=焦木
 
 item.solaris.lotr_wand_cap.0.name=秘银杖端
 item.solaris.lotr_wand_cap.1.name=魔古尔钢杖端
 
-item.solaris.lotr_wand_rod.0.name=玛罗恩杖柄
-item.solaris.lotr_wand_rod.1.name=幽暗橡木杖柄
-item.solaris.lotr_wand_rod.2.name=焦黑木杖柄
-item.solaris.lotr_wand_rod.3.name=玛罗恩法杖核心
+item.solaris.lotr_wand_rod.0.name=瑁珑木杖柄
+item.solaris.lotr_wand_rod.1.name=黑橡木杖柄
+item.solaris.lotr_wand_rod.2.name=焦木杖柄
+item.solaris.lotr_wand_rod.3.name=瑁珑木杖芯
 
-item.solaris.mithril_robe_body.name=秘银镶边神秘使法袍
-item.solaris.mithril_robe_legs.name=秘银镶边神秘使护腿
-item.solaris.mithril_robe_boots.name=秘银镶边神秘使长靴
+item.solaris.mithril_robe_body.name=镶秘银神秘使法袍
+item.solaris.mithril_robe_legs.name=镶秘银神秘使护腿
+item.solaris.mithril_robe_boots.name=镶秘银神秘使之靴
+
+item.solaris.dust_stone.name=石粉
+item.solaris.plp_cheap.name=廉价塑料板
+
+solaris.invalid_spawn_egg.1=抱歉！Soul Cairn 似乎尚不支持此生物。
+solaris.invalid_spawn_egg.2=这是退还给你的钻石——请前往 GitHub 提交问题：
+solaris.invalid_spawn_egg.3=https://github.com/AutumnalModding/Solaris/issues
+solaris.invalid_spawn_egg.4=（请务必注明出现问题的模组及生物名称！）
+
+solarsystem.solaris$beta=Solaris Beta
+solarsystem.solaris$alpha=Solaris Alpha
+
+subtitle.game.player.die=玩家死亡
+subtitle.weather.rain.above=雨：落下
+subtitle.mob.zombiepig.zpig=僵尸猪灵：呼噜
